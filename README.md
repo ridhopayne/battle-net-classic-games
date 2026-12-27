@@ -62,3 +62,4 @@ Turn on automatic update checks for every game tile from day one. It sounds triv
 Battle Net Classic Games is an independent launcher project. Blizzard Entertainment, StarCraft, Diablo, and related titles are trademarks of their respective owners. This page is not affiliated with or endorsed by Blizzard Entertainment.
 
 <!-- m:d7f6c9f733 -->
+
